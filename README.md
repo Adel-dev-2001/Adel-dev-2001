@@ -11,7 +11,7 @@ Aspiring computer science student based in Alexandria, Egypt. I build practical 
 | [Omniscribe](https://github.com/Adel-dev-2001/omniscribe) | Batch text extraction from images using the Gemini API, organising extracted text into files while preserving emojis, with English, Arabic, and Russian interfaces. | React, TypeScript, Tailwind CSS, Gemini API |
 | [Syntax](https://github.com/Adel-dev-2001/syntax) | A personal assistant chatbot integrating the Gemini API for code generation, featuring streaming responses, conversation branches, and browser-stored history. | React, TypeScript, Tailwind CSS, Vite, Gemini API |
 
-[Watch the PromptVault demonstration](ضع_رابط_الفيديو_القديم_هنا_كما_هو).
+[Watch the PromptVault demonstration](https://youtu.be/-prDHVKBQtc).
 
 ## Learning focus
 
