@@ -6,10 +6,10 @@ Aspiring computer science student based in Alexandria, Egypt. I build practical 
 
 | Project | Purpose | Technologies |
 | :--- | :--- | :--- |
-| [PromptVault](https://github.com/Adel-dev-2001/PromptVault) | A local, single-user library for organising AI image-generation prompts and images, with categories and favourites. Developed as a CS50x final project. | Python, Flask, SQLite, Jinja2 |
-| [File Station](https://github.com/Adel-dev-2001/file-station) | A web-based utility toolkit inspired by modern SaaS platforms for browser-based PDF, image, QR, and text processing. Selected files are processed locally. | React, TypeScript, Tailwind CSS, Vite, pdf-lib |
-| [Omniscribe](https://github.com/Adel-dev-2001/omniscribe) | Batch text extraction from images using the Gemini API, organising extracted text into files while preserving emojis, with English, Arabic, and Russian interfaces. | React, TypeScript, Tailwind CSS, Gemini API |
-| [Syntax](https://github.com/Adel-dev-2001/syntax) | A personal assistant chatbot integrating the Gemini API for code generation, featuring streaming responses, conversation branches, and browser-stored history. | React, TypeScript, Tailwind CSS, Vite, Gemini API |
+| [PromptVault](https://github.com/Adel-dev-2001/PromptVault) | A local, single-user library for organizing AI image-generation prompts and images, with Unicode categories and favorites. Developed as a CS50x final project, with a static browser demo on GitHub Pages. | Python, Flask, SQLite, Jinja2 |
+| [File Station](https://github.com/Adel-dev-2001/file-station) | A web-based utility toolkit inspired by modern SaaS platforms for browser-based PDF, image, QR, and text processing. All files and text are processed locally in the browser, with no backend server. | React, TypeScript, Tailwind CSS, Vite, pdf-lib |
+| [OmniScribe](https://github.com/Adel-dev-2001/omniscribe) | Batch text extraction from images using the Gemini API, organizing extracted text into files while preserving Unicode emojis, with a built-in text editor, offline demo mode, and English, Arabic, and Russian interfaces. | React, TypeScript, Tailwind CSS, Vite, Gemini API |
+| [Syntax](https://github.com/Adel-dev-2001/syntax) | A personal assistant chatbot integrating the Gemini API for code generation, featuring streaming responses, automatic model discovery and failover, sandboxed HTML/SVG/Canvas/JS previews, and Arabic/English RTL-aware rendering. | React, TypeScript, Tailwind CSS, Vite, Gemini API |
 
 [Watch the PromptVault demonstration](https://youtu.be/-prDHVKBQtc).
 
@@ -25,4 +25,4 @@ Python, Flask, SQLite, HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, V
 
 ## Project scope
 
-These repositories document learning projects, their implementation, and their limitations. PromptVault is designed for local, single-user use. The current Gemini integrations are local prototypes, not public services with protected server-side API keys. Interface translations do not indicate language proficiency.
+These repositories document learning projects, their implementation, and their limitations. PromptVault is designed for local, single-user use. The Gemini-powered apps (Syntax and OmniScribe) run client-side with a user-supplied API key rather than a backend proxy or server-side key. Interface translations do not indicate language proficiency.
