@@ -1,6 +1,6 @@
 # Adel Mohamed
 
-Aspiring computer science student based in Alexandria, Egypt. I build practical web tools with Python and TypeScript while strengthening my understanding of programming, databases, and software engineering.
+Aspiring computer science student based in Alexandria, Egypt. I build practical web applications and AI-powered tools through self-directed study while strengthening my foundations in programming, databases, and software engineering.
 
 ## Selected projects
 
